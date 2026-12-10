@@ -90,4 +90,10 @@ html {
   .neu-pressed {
     box-shadow: inset 4px 4px 10px var(--neu-shadow-dark), inset -4px -4px 10px var(--neu-shadow-light);
   }
+
+  input.neu-pressed,
+  textarea.neu-pressed,
+  select.neu-pressed {
+    box-shadow: inset 3px 3px 7px var(--neu-shadow-dark), inset -3px -3px 7px var(--neu-shadow-light);
+  }
 }
