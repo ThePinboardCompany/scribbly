@@ -65,7 +65,7 @@ export function Navbar({ isSignedIn }: NavbarProps) {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-card/80 backdrop-blur-xl shadow-sm border-b border-border"
+          ? "bg-card/90 backdrop-blur-xl neu-flat"
           : "bg-transparent"
       }`}
     >
@@ -100,7 +100,7 @@ export function Navbar({ isSignedIn }: NavbarProps) {
             {mounted && (
               <button
                 onClick={toggleTheme}
-                className="p-2 rounded-lg hover:bg-secondary transition-colors"
+                className="p-2 rounded-xl bg-card neu-sm transition-all duration-200 active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)]"
                 aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
               >
                 {theme === "light" ? (
@@ -129,14 +129,14 @@ export function Navbar({ isSignedIn }: NavbarProps) {
             {isSignedIn ? (
               <Link
                 href="/dashboard"
-                className="px-5 py-2.5 bg-foreground text-background rounded-full font-medium hover:opacity-90 transition-opacity"
+                className="px-5 py-2.5 bg-primary text-primary-foreground rounded-full font-medium neu-sm transition-all duration-200 active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)]"
               >
                 Go to Dashboard
               </Link>
             ) : (
               <Link
                 href="/signup"
-                className="px-5 py-2.5 bg-foreground text-background rounded-full font-medium hover:opacity-90 transition-opacity"
+                className="px-5 py-2.5 bg-primary text-primary-foreground rounded-full font-medium neu-sm transition-all duration-200 active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)]"
               >
                 Get Started
               </Link>

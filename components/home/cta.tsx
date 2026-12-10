@@ -29,7 +29,7 @@ export function CTA() {
       <div className="max-w-7xl mx-auto px-6">
         <div
           ref={ref}
-          className={`relative overflow-hidden rounded-3xl bg-foreground text-background p-12 md:p-20 transition-all duration-700 ${
+          className={`relative overflow-hidden rounded-3xl bg-card text-card-foreground p-12 md:p-20 neu-flat transition-all duration-700 ${
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
@@ -41,14 +41,14 @@ export function CTA() {
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-balance">
               Start your next idea on Scribbly
             </h2>
-            <p className="text-xl text-background/70 mb-10 max-w-xl mx-auto">
+            <p className="text-xl text-muted-foreground mb-10 max-w-xl mx-auto">
               Join thousands of teams turning chaos into clarity. Free to start, visualize your ideas in seconds.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/dashboard" className="px-8 py-4 bg-background text-foreground rounded-full font-medium text-lg hover:opacity-90 transition-all hover:scale-105">
+              <Link href="/dashboard" className="px-8 py-4 bg-primary text-primary-foreground rounded-full font-medium text-lg neu-sm transition-all duration-200 hover:-translate-y-0.5 active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)]">
                 Create Your Board
               </Link>
-              <Link href="/docs" className="px-8 py-4 bg-transparent border-2 border-background/30 text-background rounded-full font-medium text-lg hover:bg-background/10 transition-all hover:scale-105">
+              <Link href="/docs" className="px-8 py-4 bg-secondary text-secondary-foreground rounded-full font-medium text-lg neu-sm transition-all duration-200 hover:-translate-y-0.5 active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)]">
                 Learn More
               </Link>
             </div>

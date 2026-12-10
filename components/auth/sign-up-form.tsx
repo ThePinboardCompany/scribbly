@@ -87,7 +87,7 @@ export function SignUpForm() {
               name="code"
               type="text"
               placeholder="Enter your code"
-              className="w-full px-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full px-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
             {errors.fields.code && (
@@ -98,7 +98,7 @@ export function SignUpForm() {
           <button
             type="submit"
             disabled={isLoading}
-            className="w-full py-3.5 bg-primary text-primary-foreground rounded-xl font-semibold text-base hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-card transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+            className="w-full py-3.5 bg-primary text-primary-foreground rounded-2xl font-semibold text-base neu-sm active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {isLoading ? "Verifying..." : "Verify"}
           </button>
@@ -146,7 +146,7 @@ export function SignUpForm() {
                 name="firstName"
                 type="text"
                 placeholder="First name"
-                className="w-full pl-10 pr-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+                className="w-full pl-10 pr-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
                 required
               />
             </div>
@@ -168,7 +168,7 @@ export function SignUpForm() {
                 name="lastName"
                 type="text"
                 placeholder="Last name"
-                className="w-full pl-10 pr-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+                className="w-full pl-10 pr-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
                 required
               />
             </div>
@@ -191,7 +191,7 @@ export function SignUpForm() {
               name="username"
               type="text"
               placeholder="Choose a username"
-              className="w-full pl-10 pr-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full pl-10 pr-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
           </div>
@@ -213,7 +213,7 @@ export function SignUpForm() {
               name="email"
               type="email"
               placeholder="you@example.com"
-              className="w-full pl-10 pr-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full pl-10 pr-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
           </div>
@@ -235,7 +235,7 @@ export function SignUpForm() {
               name="password"
               type={showPassword ? "text" : "password"}
               placeholder="Create a password"
-              className="w-full pl-10 pr-12 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full pl-10 pr-12 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
             <button
@@ -269,7 +269,7 @@ export function SignUpForm() {
               name="confirmPassword"
               type={showPassword ? "text" : "password"}
               placeholder="Confirm your password"
-              className="w-full pl-10 pr-12 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full pl-10 pr-12 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
             <button
@@ -311,7 +311,7 @@ export function SignUpForm() {
         <button
           type="submit"
           disabled={isLoading}
-          className="w-full py-3.5 bg-primary text-primary-foreground rounded-xl font-semibold text-base hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-card transition-all disabled:opacity-60 disabled:cursor-not-allowed mt-2"
+          className="w-full py-3.5 bg-primary text-primary-foreground rounded-2xl font-semibold text-base neu-sm active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-all disabled:opacity-60 disabled:cursor-not-allowed mt-2"
         >
           {isLoading ? (
             <span className="flex items-center justify-center gap-2">

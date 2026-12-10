@@ -20,9 +20,9 @@ function FloatingShape({
 function WhiteboardIllustration() {
   return (
     <div className="relative w-full max-w-md">
-      <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/20">
+      <div className="relative rounded-3xl bg-card p-5 neu-flat">
         {/* Toolbar */}
-        <div className="flex items-center gap-2 mb-4 pb-3 border-b border-white/20">
+        <div className="flex items-center gap-2 mb-4 pb-3 border-b border-border">
           <div className="w-2.5 h-2.5 rounded-full bg-red-400" />
           <div className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
           <div className="w-2.5 h-2.5 rounded-full bg-green-400" />
@@ -31,7 +31,7 @@ function WhiteboardIllustration() {
             {[1, 2, 3, 4].map((i) => (
               <div
                 key={i}
-                className="w-6 h-6 rounded-md bg-white/20 flex items-center justify-center"
+                className="w-6 h-6 rounded-md bg-secondary flex items-center justify-center neu-pressed"
               >
                 <div className="w-3 h-3 bg-white/40 rounded-sm" />
               </div>
@@ -40,7 +40,7 @@ function WhiteboardIllustration() {
         </div>
 
         {/* Canvas */}
-        <div className="relative h-48 bg-white/5 rounded-xl overflow-hidden">
+        <div className="relative h-48 bg-secondary rounded-2xl overflow-hidden neu-pressed">
           {/* Sticky notes */}
           <div
             className="absolute top-3 left-3 w-20 h-20 bg-yellow-300/90 rounded-lg shadow-lg p-2 -rotate-3 animate-float"
@@ -104,7 +104,7 @@ function WhiteboardIllustration() {
               C
             </div>
           </div>
-          <span className="text-sm text-white/80">3 collaborating now</span>
+          <span className="text-sm text-muted-foreground">3 collaborating now</span>
         </div>
       </div>
     </div>
@@ -121,9 +121,7 @@ export function AuthLayout({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen w-full flex relative overflow-hidden">
-      <div className="absolute inset-0 bg-linear-to-br from-purple-600 via-blue-500 to-pink-500" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(124,58,237,0.3),transparent_50%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,rgba(236,72,153,0.3),transparent_50%)]" />
+      <div className="absolute inset-0 bg-background" />
 
       <FloatingShape
         className="w-64 h-64 bg-white/5 rounded-full blur-3xl top-20 left-10"
@@ -146,10 +144,10 @@ export function AuthLayout({ children }: { children: React.ReactNode }) {
       >
         <div className="max-w-lg space-y-8">
           <div className="space-y-4">
-            <h1 className="text-4xl xl:text-5xl font-bold text-white leading-tight text-balance">
+            <h1 className="text-4xl xl:text-5xl font-bold text-foreground leading-tight text-balance">
               Think visually with Scribbly
             </h1>
-            <p className="w-md text-lg text-white/80 leading-relaxed">
+            <p className="w-md text-lg text-muted-foreground leading-relaxed">
               The collaborative online whiteboard designed to help teams and individuals brainstorm, plan, and visualize ideas in real-time.
             </p>
           </div>
@@ -165,7 +163,7 @@ export function AuthLayout({ children }: { children: React.ReactNode }) {
       >
         <div className="w-full max-w-md">
           {/* Auth Card */}
-          <div className="bg-card rounded-2xl shadow-2xl p-8 border border-border/50">
+          <div className="bg-card rounded-3xl neu-flat p-8">
             {children}
           </div>
         </div>

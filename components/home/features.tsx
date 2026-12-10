@@ -115,7 +115,7 @@ function FeatureCard({
   return (
     <div
       ref={ref}
-      className={`group p-8 bg-card rounded-2xl border border-border hover:border-primary/30 hover:shadow-xl transition-all duration-500 cursor-pointer ${
+      className={`group p-8 bg-card rounded-3xl neu-flat hover:-translate-y-1 transition-all duration-300 cursor-pointer ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
       }`}
       style={{ transitionDelay: `${index * 100}ms` }}

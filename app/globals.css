@@ -19,6 +19,9 @@
   --canvas: #fafafa;
   --canvas-grid: #e5e7eb;
   --warning: #EF4444;
+  --neu-shadow-dark: rgba(15, 23, 42, 0.08);
+  --neu-shadow-strong: rgba(15, 23, 42, 0.12);
+  --neu-shadow-light: rgba(255, 255, 255, 0.95);
 }
 
 .dark {
@@ -39,6 +42,9 @@
   --canvas: #18181b;
   --canvas-grid: #3f3f46;
   --warning: #EF4444;
+  --neu-shadow-dark: rgba(0, 0, 0, 0.65);
+  --neu-shadow-strong: rgba(0, 0, 0, 0.65);
+  --neu-shadow-light: rgba(255, 255, 255, 0.05);
 }
 
 @theme inline {
@@ -70,4 +76,18 @@ body {
 
 html {
   scroll-behavior: smooth;
+}
+
+@layer utilities {
+  .neu-flat {
+    box-shadow: 8px 8px 18px var(--neu-shadow-dark), -8px -8px 18px var(--neu-shadow-light);
+  }
+
+  .neu-sm {
+    box-shadow: 4px 4px 10px var(--neu-shadow-dark), -4px -4px 10px var(--neu-shadow-light);
+  }
+
+  .neu-pressed {
+    box-shadow: inset 4px 4px 10px var(--neu-shadow-dark), inset -4px -4px 10px var(--neu-shadow-light);
+  }
 }

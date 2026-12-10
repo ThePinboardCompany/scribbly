@@ -145,7 +145,7 @@ export function SignInForm() {
               placeholder="Enter your code"
               value={verificationCode}
               onChange={(e) => setVerificationCode(e.target.value)}
-              className="w-full px-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full px-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
           </div>
@@ -157,7 +157,7 @@ export function SignInForm() {
           <button
             type="submit"
             disabled={isLoading}
-            className="w-full py-3.5 bg-primary text-primary-foreground rounded-xl font-semibold text-base hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-card transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+            className="w-full py-3.5 bg-primary text-primary-foreground rounded-2xl font-semibold text-base neu-sm active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
           >
             {isLoading ? "Verifying..." : "Verify"}
           </button>
@@ -200,7 +200,7 @@ export function SignInForm() {
               name="email"
               type="email"
               placeholder="you@example.com"
-              className="w-full pl-10 pr-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full pl-10 pr-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
           </div>
@@ -212,7 +212,7 @@ export function SignInForm() {
         <button
           type="submit"
           disabled={isLoading}
-          className="w-full py-3.5 bg-primary text-primary-foreground rounded-xl font-semibold text-base hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-card transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+          className="w-full py-3.5 bg-primary text-primary-foreground rounded-2xl font-semibold text-base neu-sm active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
         >
           {isLoading ? "Sending..." : "Send reset code"}
         </button>
@@ -249,7 +249,7 @@ if (step === "forgot-code") {
             name="code"
             type="text"
             placeholder="Enter your code"
-            className="w-full px-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+            className="w-full px-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
             required
           />
           {errors.fields.code && (
@@ -260,7 +260,7 @@ if (step === "forgot-code") {
         <button
           type="submit"
           disabled={isLoading}
-          className="w-full py-3.5 bg-primary text-primary-foreground rounded-xl font-semibold text-base hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-card transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+          className="w-full py-3.5 bg-primary text-primary-foreground rounded-2xl font-semibold text-base neu-sm active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
         >
           {isLoading ? "Verifying..." : "Verify code"}
         </button>
@@ -301,7 +301,7 @@ if (step === "forgot-password") {
               name="password"
               type={showPassword ? "text" : "password"}
               placeholder="Enter your new password"
-              className="w-full pl-10 pr-12 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full pl-10 pr-12 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
             <button
@@ -325,7 +325,7 @@ if (step === "forgot-password") {
         <button
           type="submit"
           disabled={isLoading}
-          className="w-full py-3.5 bg-primary text-primary-foreground rounded-xl font-semibold text-base hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-card transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+          className="w-full py-3.5 bg-primary text-primary-foreground rounded-2xl font-semibold text-base neu-sm active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
         >
           {isLoading ? "Updating..." : "Set new password"}
         </button>
@@ -362,7 +362,7 @@ if (step === "forgot-password") {
               name="identifier"
               type="text"
               placeholder="Email or username"
-              className="w-full pl-10 pr-4 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full pl-10 pr-4 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
           </div>
@@ -384,7 +384,7 @@ if (step === "forgot-password") {
               name="password"
               type={showPassword ? "text" : "password"}
               placeholder="Enter your password"
-              className="w-full pl-10 pr-12 py-3 bg-secondary border border-border rounded-xl text-card-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent transition-all"
+              className="w-full pl-10 pr-12 py-3 bg-secondary text-card-foreground placeholder:text-muted-foreground rounded-2xl neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-shadow"
               required
             />
             <button
@@ -423,7 +423,7 @@ if (step === "forgot-password") {
         <button
           type="submit"
           disabled={isLoading}
-          className="w-full py-3.5 bg-primary text-primary-foreground rounded-xl font-semibold text-base hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-card transition-all disabled:opacity-60 disabled:cursor-not-allowed"
+          className="w-full py-3.5 bg-primary text-primary-foreground rounded-2xl font-semibold text-base neu-sm active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
         >
           {isLoading ? (
             <span className="flex items-center justify-center gap-2">

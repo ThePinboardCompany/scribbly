@@ -28,7 +28,7 @@ function FloatingElement({
 function WhiteboardIllustration() {
   return (
     <div className="relative w-full max-w-lg mx-auto">
-      <div className="relative bg-card rounded-2xl shadow-2xl p-6 border border-border">
+      <div className="relative bg-card rounded-3xl neu-flat p-6">
         {/* Toolbar */}
         <div className="flex items-center gap-2 mb-4 pb-4 border-b border-border">
           <div className="w-3 h-3 rounded-full bg-red-400" />
@@ -171,7 +171,7 @@ export function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/signup" className="px-8 py-4 bg-foreground text-background rounded-full font-medium text-lg hover:opacity-90 transition-all hover:scale-105">
+              <Link href="/signup" className="px-8 py-4 bg-primary text-primary-foreground rounded-full font-medium text-lg neu-sm transition-all duration-200 hover:-translate-y-0.5 active:neu-pressed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ring)]">
                 Start Brainstorming
               </Link>
               <Link href="/docs" className="px-8 py-4 bg-transparent border-2 border-border text-foreground rounded-full font-medium text-lg hover:bg-secondary transition-all hover:scale-105">

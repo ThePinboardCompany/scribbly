@@ -42,7 +42,7 @@ export function Preview() {
           }`}
         >
           {/* Main preview container */}
-          <div className="relative bg-card rounded-3xl shadow-2xl border border-border overflow-hidden">
+          <div className="relative bg-card rounded-3xl neu-flat overflow-hidden">
             {/* Toolbar */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-border bg-muted/30">
               <div className="flex items-center gap-3">
